@@ -40,7 +40,7 @@ Alternatively, you can download it manually as a zip file (you will need to unzi
 
 ```
 cd juno-cgmlst
-conda env update -f envs/juno_cgmlst.yaml
+conda env create -f envs/juno_cgmlst.yaml
 ```
 
 ## Parameters & Usage
